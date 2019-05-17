@@ -1,6 +1,6 @@
 * ar71xx: DE locate, but channel 12 and 13 are disabled: https://dev.archive.openwrt.org/ticket/9678
 * Index of /jow/public_html/reghack/: http://luci.subsignal.org/~jow/reghack/
-
+   -> mirror https://github.com/leesy24/reghack
 ```
 The reghack utility replaces the regulatory domain rules in the driver binaries
 with less restrictive ones. The current version also lifts the 5GHz radar
